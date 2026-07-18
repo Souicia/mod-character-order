@@ -113,7 +113,7 @@ namespace
         return characters;
     }
 
-	void SaveCharacterOrder(
+    void SaveCharacterOrder(
         Player* player,
         std::vector<CharacterOrderEntry> const& characters)
     {
@@ -238,9 +238,9 @@ namespace
             CHARACTER_ORDER_SENDER_SELECTED,
             selected->Guid);
 
-		if (position > 1)
+        if (position > 1)
         {
-			AddGossipItemFor(
+            AddGossipItemFor(
                 player,
                 GOSSIP_ICON_CHAT,
                 "Move up",
